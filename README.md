@@ -21,8 +21,9 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Validate VAST tags
-        uses: aleksUIX/vastlint-action@v1
+        uses: aleksUIX/vastlint-action@v1.1.0
         with:
+          version: cli-v0.20.0
           path: tags/**/*.xml
           fail-on-warning: "true"
 ```
@@ -30,7 +31,7 @@ jobs:
 ## Inputs
 
 - `path` (default: `tags/**/*.xml`): File, glob, or directory to validate.
-- `version` (default: `latest`): Use `latest` for the latest stable CLI or pin a tools release such as `cli-v0.19.4`. Legacy tags such as `v0.15.3` still select archives from the engine repository.
+- `version` (default: `latest`): Use `latest` for the latest stable CLI or pin a tools release such as `cli-v0.20.0`. Legacy tags such as `v0.15.3` still select archives from the engine repository.
 - `fail-on-warning` (default: `false`): Set to `true` to fail on warnings.
 - `format` (default: empty): Optional output format, for example `json`.
 - `extra-args` (default: empty): Extra arguments appended to `vastlint check`.
