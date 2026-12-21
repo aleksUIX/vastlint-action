@@ -21,7 +21,11 @@ jobs:
         uses: ./
         with:
           path: test/fixtures/valid.xml
-          version: v0.15.3
+          version: cli-v0.19.4
+      - name: Latest CLI passes
+        uses: ./
+        with:
+          path: test/fixtures/valid.xml
       - name: Invalid fixture fails
         id: invalid
         continue-on-error: true

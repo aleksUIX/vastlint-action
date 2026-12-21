@@ -30,7 +30,7 @@ jobs:
 ## Inputs
 
 - `path` (default: `tags/**/*.xml`): File, glob, or directory to validate.
-- `version` (default: `latest`): `vastlint` release tag (for example `v0.11.1`) or `latest`.
+- `version` (default: `latest`): Use `latest` for the latest stable CLI or pin a tools release such as `cli-v0.19.4`. Legacy tags such as `v0.15.3` still select archives from the engine repository.
 - `fail-on-warning` (default: `false`): Set to `true` to fail on warnings.
 - `format` (default: empty): Optional output format, for example `json`.
 - `extra-args` (default: empty): Extra arguments appended to `vastlint check`.
@@ -38,7 +38,7 @@ jobs:
 ## Notes
 
 - Supported runners: Linux and macOS.
-- This action downloads release binaries from `aleksUIX/vastlint`.
+- The CLI ships in [vastlint-tools](https://github.com/aleksUIX/vastlint-tools/releases). Resolving `latest` requires `jq` and access to the GitHub releases API. Pin a CLI tag to skip that lookup.
 
 ## License
 
